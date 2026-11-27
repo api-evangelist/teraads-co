@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tera Ads provides an AI‑powered ad management platform for Shopify merchants, integrating with Meta, Google and other ad networks. It offers free tools such as store audits, profit calculators, and pixel validators, plus paid plans that generate ad copy and automate campaign optimization. The service runs locally in the browser or as a Mac app, ensuring data never leaves the user’s machine. It helps merchants understand true ROAS, reduce wasted spend, and automate ad creation with AI assistants.
+Tera Ads provides an AI‑powered ad management platform that integrates directly with Shopify stores to analyze ad spend, calculate real profit, and automate campaign optimization. Users can upload Meta, Google, or Shopify export data, run free store audits, and receive actionable insights such as true ROAS, POAS, and break‑even analysis. The service includes AI workflows, benchmark comparisons, and tools like CAPI payload validation and pixel verification, all accessible via a macOS app and web interface.
 
-**Areas:** Advertising · AI · Shopify · Marketing · Analytics · Company
+**Areas:** Shopify · AI · Meta Ads · Google Ads
 
 ## Tera Ads on APIs.io
 
 Everything profiled for Tera Ads is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/teraads-co/](https://apis.io/providers/teraads-co/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Tera Ads API](https://apis.io/apis/teraads-co/tera-ads-api/) — AI‑powered ad management platform API for Shopify merchants.
 
 ### Published properties
 
@@ -108,18 +104,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 25.1** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 22.6** — emerging · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 23.8 |
 | Developer ergonomics | 7.1 |
 | Access clarity | 59.1 |
 
-**Agent readiness 24.2** — agent-aware
+**Agent readiness 21.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -134,7 +130,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -145,9 +141,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 23.6** — Horizontal (data, software, accessibility, platform)
 
